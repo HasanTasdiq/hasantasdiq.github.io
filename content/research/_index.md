@@ -14,7 +14,13 @@ My research centers on Quantum Network Routing and Resource Scheduling. I design
 - Entanglement generation, caching and swapping
 - Quantum network deployment and repeater placement
 - Multi-agent and deep reinforcement learning for networked systems
+- Quantum error correction (QEC)
 - Quantum key distribution
+
+---
+
+## Current Research
+**Quantum Error Correction (ongoing):** I am currently working on quantum error correction, building on my background in quantum networks and reinforcement learning.
 
 ---
 
