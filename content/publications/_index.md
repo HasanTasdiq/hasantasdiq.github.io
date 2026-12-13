@@ -16,7 +16,7 @@ pagination: false
 
 ## Peer-Reviewed Publications
 
-- **Tasdiqul Islam**, Rasman Mubtasim Swargo, and Md Arifuzzaman. "Learning-Based Entanglement Generation for Quantum Routing." In Proceedings of the 2026 ACM SIGCOMM Workshop on Quantum Networks and Distributed Quantum Computing (QuNet '26). ACM, 2026, pp. 1-6. [[DOI]](https://doi.org/10.1145/3833409.3833438)
+- **Tasdiqul Islam**, Rasman Mubtasim Swargo, and Md Arifuzzaman. "Learning-Based Entanglement Generation for Quantum Routing." In Proceedings of the 2026 ACM SIGCOMM Workshop on Quantum Networks and Distributed Quantum Computing (QuNet '26). ACM, 2026, pp. 1-6. [[DOI]](https://doi.org/10.1145/3833409.3833438) [[arXiv]](https://arxiv.org/abs/2505.08958)
 
 - **Tasdiqul Islam**, Engin Arslan, and Md Arifuzzaman. "QuRA: Reinforcement Learning Based Routing for Quantum Networks". In Proceedings of the 23rd IEEE Consumer Communications & Networking Conference (CCNC '26), Las Vegas, NV, USA, 2026. [[DOI]](https://doi.org/10.1109/CCNC65079.2026.11366585)
 
@@ -30,5 +30,3 @@ pagination: false
 
 ## Preprints
 - **Tasdiqul Islam**, Engin Arslan, Rasman Mubtasim Swargo, and Md Arifuzzaman, 2026. Scalable Quantum Key Distribution via GHZ Entanglement and Qubit Reuse. arXiv preprint [arXiv:2608.21667](https://arxiv.org/abs/2608.21667)
-
-- **Tasdiqul Islam**, M. Arifuzzaman and E. Arslan, 2025. Adaptive Entanglement Generation for Quantum Routing. arXiv preprint [arXiv:2505.08958](https://arxiv.org/abs/2505.08958)

@@ -20,12 +20,13 @@ My research centers on Quantum Network Routing and Resource Scheduling. I design
 ## Ongoing Projects
 - **DQRL based Parallel Routing in Quantum Nerworks**: Parallel decision making for Routing in QUantum Netowrks  
   - [Project page](/projects/parqura)  
-- **Adaptive Entanglement Generation (AEG)**: Designed a resource management framework that uses Reinforcement Learning to intelligently select which links to entangle and cache for future use
-  - [Project page](/projects/aeg)  
 
 ---
 
 ## Past Projects
+- **Adaptive Entanglement Generation (AEG)**: A resource management framework that uses Reinforcement Learning to intelligently select which links to entangle and cache for future use. Published at ACM SIGCOMM QuNet '26.
+  - [Project page](/projects/aeg)
+
 - **QuRA: Reinforcement Learning Based Routing:**: A fidelity-aware routing algorithm using Deep Q-Learning to optimize entanglement distribution in quantum networks, achieving up to 90% higher success rates than traditional methods.
   - [Project page](/projects/qura)
 
