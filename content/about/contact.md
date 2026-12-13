@@ -4,6 +4,6 @@ weight: 40
 ---
 
 - **Email**: txi7184 [at] mavs.uta.edu  
-- **Office**:  900 S Center St, Arlington, TX 76010
 - **LinkedIn**: [linkedin.com/in/tasdiqul-islam-07b41b16a](https://www.linkedin.com/in/tasdiqul-islam-07b41b16a/)  
+- **Google Scholar**: [Tasdiqul Islam](https://scholar.google.com/citations?user=SuBVU04AAAAJ&hl=en)  
 - **GitHub**: [github.com/HasanTasdiq](https://github.com/HasanTasdiq)

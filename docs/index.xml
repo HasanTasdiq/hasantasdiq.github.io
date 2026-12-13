@@ -6,40 +6,15 @@
     <description>Recent content in Home on Tasdiqul Islam</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Fri, 10 Oct 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://hasantasdiq.github.io/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title></title>
-      <link>https://hasantasdiq.github.io/landing/welcome/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://hasantasdiq.github.io/landing/welcome/</guid>
-      <description>&lt;!-- end-chunk --&gt;
-&lt;!-- begin-chunk data-anchor=&#34;s-mahmudul-hasan&#34; --&gt;
-
-&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;S Mahmudul Hasan
-  &lt;a href=&#34;#s-mahmudul-hasan&#34; class=&#34;header-anchor-link&#34;&gt;
-&lt;svg
-    xmlns=&#34;http://www.w3.org/2000/svg&#34;
-    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
-    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
-    stroke-linejoin=&#34;round&#34;&gt;
-    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
-&lt;/svg&gt;
-
-&lt;/a&gt;
-&lt;/h1&gt;
-
-&lt;p&gt;&lt;em&gt;Ph.D. Student in Computer Science, Tulane University, New Orleans, Louisiana&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Research focus:&lt;/strong&gt; Convergence of AI and Edge Computing, Systems&lt;/p&gt;</description>
-    </item>
-    
+    <lastBuildDate>Sat, 01 Aug 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://hasantasdiq.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>About Me</title>
       <link>https://hasantasdiq.github.io/about/bio/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>https://hasantasdiq.github.io/about/bio/</guid>
-      <description>&lt;p&gt;I bridge the gap between quantum theory and scalable systems. Currently pursuing my Ph.D. at UT Arlington (Expecting to graduate in May&#39;2026), I use Deep Reinforcement Learning to solve routing bottlenecks in quantum networks. My research creates adaptive, fidelity-aware algorithms that prioritize real-world throughput, backed by my 3+ years of industry engineering experience&lt;/p&gt;</description>
+      <description>&lt;p&gt;I am a quantum networking researcher. I completed my Ph.D. in Computer Science at the University of Texas at Arlington in 2026, advised by Prof. Hao Che. My dissertation, &lt;em&gt;Scalable Quantum Network Routing through Reinforcement Learning and Resource Optimization&lt;/em&gt;, tackles routing and resource allocation in networks where entanglement decoheres, is consumed on use, and degrades with every swap.&lt;/p&gt;
+&lt;p&gt;My work spans the stack of quantum network control: heuristic repeater placement that runs orders of magnitude faster than integer linear programming, entanglement caching and proactive swapping, learning-based entanglement generation, and QuRA, a fidelity-aware routing framework with single-agent (QuRA-Seq) and multi-agent QMIX-based (QuRA-Hive) variants. I also work on quantum key distribution with GHZ states.&lt;/p&gt;</description>
     </item>
     
     <item>
@@ -49,51 +24,26 @@
       
       <guid>https://hasantasdiq.github.io/about/education/</guid>
       <description>&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Ph.D. in Computer Science and Engineering&lt;/strong&gt;, University of Texas at Arlington, Texas, USA, Expected 2026&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ph.D. in Computer Science&lt;/strong&gt;, Department of Computer Science and Engineering, University of Texas at Arlington, Texas, USA, 2026
+&lt;ul&gt;
+&lt;li&gt;Dissertation: &lt;a href=&#34;https://mavmatrix.uta.edu/cse_dissertations2/20/&#34;&gt;&lt;em&gt;Scalable Quantum Network Routing through Reinforcement Learning and Resource Optimization&lt;/em&gt;&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Advisor: &lt;a href=&#34;https://www.uta.edu/academics/faculty/profile?user=hche&#34;&gt;Prof. Hao Che&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;B.Sc. in Computer Science and Engineering&lt;/strong&gt;, Bangladesh University of Engineering and Technology, Dhaka, Bangladesh, 2019&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
     
     <item>
-      <title>News</title>
-      <link>https://hasantasdiq.github.io/landing/news/</link>
+      <title>Experience</title>
+      <link>https://hasantasdiq.github.io/about/experience/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
-      <guid>https://hasantasdiq.github.io/landing/news/</guid>
-      <description>&lt;!-- end-chunk --&gt;
-&lt;!-- begin-chunk data-anchor=&#34;latest-news&#34; --&gt;
-
-&lt;h2 class=&#34;header-anchor-wrapper&#34;&gt;Latest News
-  &lt;a href=&#34;#latest-news&#34; class=&#34;header-anchor-link&#34;&gt;
-&lt;svg
-    xmlns=&#34;http://www.w3.org/2000/svg&#34;
-    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
-    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
-    stroke-linejoin=&#34;round&#34;&gt;
-    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
-&lt;/svg&gt;
-
-&lt;/a&gt;
-&lt;/h2&gt;
-
-&lt;ul&gt;
-&lt;li&gt;📢 &lt;em&gt;Sept 2025&lt;/em&gt;: Presented our latest paper at ACM CCS.&lt;/li&gt;
-&lt;li&gt;📝 &lt;em&gt;Aug 2025&lt;/em&gt;: Blogged about symbolic execution and real-world testing.&lt;/li&gt;
-&lt;li&gt;🎓 &lt;em&gt;May 2025&lt;/em&gt;: Completed PhD candidacy exam successfully.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    
-    <item>
-      <title>Quick Links</title>
-      <link>https://hasantasdiq.github.io/landing/quicklinks/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://hasantasdiq.github.io/landing/quicklinks/</guid>
+      <guid>https://hasantasdiq.github.io/about/experience/</guid>
       <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://hasantasdiq.github.io/about/&#34;&gt;About&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://hasantasdiq.github.io/research/&#34;&gt;Research&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://hasantasdiq.github.io/publications/&#34;&gt;Publications&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://hasantasdiq.github.io/posts/&#34;&gt;Blog&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Senior Software Engineer&lt;/strong&gt;, Reve Systems Ltd., Dhaka, Bangladesh, Apr 2021 – 2022&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Software Engineer&lt;/strong&gt;, Reve Systems Ltd., Dhaka, Bangladesh, Oct 2020 – Apr 2021&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Software Developer&lt;/strong&gt;, Cokreates Ltd., Dhaka, Bangladesh, Jan 2019 – 2020&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
     
@@ -105,144 +55,19 @@
       <guid>https://hasantasdiq.github.io/about/contact/</guid>
       <description>&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Email&lt;/strong&gt;: txi7184 [at] mavs.uta.edu&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Office&lt;/strong&gt;:  900 S Center St, Arlington, TX 76010&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;LinkedIn&lt;/strong&gt;: &lt;a href=&#34;https://www.linkedin.com/in/tasdiqul-islam-07b41b16a/&#34;&gt;linkedin.com/in/tasdiqul-islam-07b41b16a&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Google Scholar&lt;/strong&gt;: &lt;a href=&#34;https://scholar.google.com/citations?user=SuBVU04AAAAJ&amp;amp;hl=en&#34;&gt;Tasdiqul Islam&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;GitHub&lt;/strong&gt;: &lt;a href=&#34;https://github.com/HasanTasdiq&#34;&gt;github.com/HasanTasdiq&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
     
     <item>
-      <title>Find Me Online</title>
-      <link>https://hasantasdiq.github.io/landing/social/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <title>QuRA-Hive: Multi-Agent Parallel Routing in Quantum Networks</title>
+      <link>https://hasantasdiq.github.io/projects/parqura/</link>
+      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       
-      <guid>https://hasantasdiq.github.io/landing/social/</guid>
-      <description>&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://www.linkedin.com/in/yourprofile&#34;&gt;LinkedIn&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://github.com/yourusername&#34;&gt;GitHub&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://scholar.google.com/citations?user=XXXXX&#34;&gt;Google Scholar&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    
-    <item>
-      <title>RL Notes: Huggin Face RL Course</title>
-      <link>https://hasantasdiq.github.io/posts/hfrl-1/</link>
-      <pubDate>Fri, 10 Oct 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://hasantasdiq.github.io/posts/hfrl-1/</guid>
-      <description>&lt;!-- end-chunk --&gt;
-&lt;!-- begin-chunk data-anchor=&#34;hfrl-unit-1&#34; --&gt;
-
-&lt;h2 class=&#34;header-anchor-wrapper&#34;&gt;&lt;a href=&#34;https://huggingface.co/learn/deep-rl-course/en/unit1&#34;&gt;HFRL Unit-1&lt;/a&gt;
-  &lt;a href=&#34;#hfrl-unit-1&#34; class=&#34;header-anchor-link&#34;&gt;
-&lt;svg
-    xmlns=&#34;http://www.w3.org/2000/svg&#34;
-    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
-    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
-    stroke-linejoin=&#34;round&#34;&gt;
-    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
-&lt;/svg&gt;
-
-&lt;/a&gt;
-&lt;/h2&gt;
-
-&lt;!-- end-chunk --&gt;
-&lt;!-- begin-chunk data-anchor=&#34;summary&#34; --&gt;
-
-&lt;h3 class=&#34;header-anchor-wrapper&#34;&gt;Summary
-  &lt;a href=&#34;#summary&#34; class=&#34;header-anchor-link&#34;&gt;
-&lt;svg
-    xmlns=&#34;http://www.w3.org/2000/svg&#34;
-    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
-    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
-    stroke-linejoin=&#34;round&#34;&gt;
-    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
-&lt;/svg&gt;
-
-&lt;/a&gt;
-&lt;/h3&gt;
-
-&lt;ul&gt;
-&lt;li&gt;
-&lt;p&gt;Reinforcement Learning is a method where an agent learns by interacting with its environment, using trial and error and feedback from rewards.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Attention-Free Transformer: Escaping the Quadratic Bottleneck</title>
-      <link>https://hasantasdiq.github.io/posts/aft-1/</link>
-      <pubDate>Sun, 28 Sep 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://hasantasdiq.github.io/posts/aft-1/</guid>
-      <description>&lt;!-- end-chunk --&gt;
-&lt;!-- begin-chunk data-anchor=&#34;attention-free-transformer-escaping-the-quadratic-bottleneck&#34; --&gt;
-
-&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;Attention-Free Transformer: Escaping the Quadratic Bottleneck
-  &lt;a href=&#34;#attention-free-transformer-escaping-the-quadratic-bottleneck&#34; class=&#34;header-anchor-link&#34;&gt;
-&lt;svg
-    xmlns=&#34;http://www.w3.org/2000/svg&#34;
-    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
-    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
-    stroke-linejoin=&#34;round&#34;&gt;
-    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
-&lt;/svg&gt;
-
-&lt;/a&gt;
-&lt;/h1&gt;
-
-&lt;p&gt;&lt;em&gt;How AFT rethinks attention to achieve linear complexity while preserving performance&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;The Transformer architecture revolutionized AI, but its self-attention mechanism comes with a fundamental limitation: quadratic complexity $\mathcal{O}(n^2)$ with sequence length. This makes processing long sequences computationally prohibitive. The Attention-Free Transformer (AFT) emerges as an elegant solution that maintains strong performance while achieving linear complexity.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Demystifying Transformers: Attention, Multi-Head Magic, and the Math Behind the Revolution</title>
-      <link>https://hasantasdiq.github.io/posts/transformers-1/</link>
-      <pubDate>Sat, 27 Sep 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://hasantasdiq.github.io/posts/transformers-1/</guid>
-      <description>&lt;!-- end-chunk --&gt;
-&lt;!-- begin-chunk data-anchor=&#34;demystifying-transformers-attention-multi-head-magic-and-the-math-behind-the-revolution&#34; --&gt;
-
-&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;Demystifying Transformers: Attention, Multi-Head Magic, and the Math Behind the Revolution
-  &lt;a href=&#34;#demystifying-transformers-attention-multi-head-magic-and-the-math-behind-the-revolution&#34; class=&#34;header-anchor-link&#34;&gt;
-&lt;svg
-    xmlns=&#34;http://www.w3.org/2000/svg&#34;
-    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
-    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
-    stroke-linejoin=&#34;round&#34;&gt;
-    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
-&lt;/svg&gt;
-
-&lt;/a&gt;
-&lt;/h1&gt;
-
-&lt;p&gt;&lt;em&gt;From single head to multi-head attention - understanding the architectural breakthrough that changed AI forever&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;The Transformer architecture, introduced in the seminal &amp;ldquo;Attention Is All You Need&amp;rdquo; paper, revolutionized natural language processing by replacing recurrent networks with a purely attention-based approach. At its heart lies the self-attention mechanism - a powerful way for models to understand relationships between all words in a sequence simultaneously.&lt;/p&gt;</description>
-    </item>
-    
-    <item>
-      <title>Demystifying RNNs: A Deep Dive into Dimensions and Parameters</title>
-      <link>https://hasantasdiq.github.io/posts/rnn-1/</link>
-      <pubDate>Fri, 26 Sep 2025 00:00:00 +0000</pubDate>
-      
-      <guid>https://hasantasdiq.github.io/posts/rnn-1/</guid>
-      <description>&lt;!-- end-chunk --&gt;
-&lt;!-- begin-chunk data-anchor=&#34;demystifying-rnns-a-deep-dive-into-dimensions-and-parameters&#34; --&gt;
-
-&lt;h1 class=&#34;header-anchor-wrapper&#34;&gt;Demystifying RNNs: A Deep Dive into Dimensions and Parameters
-  &lt;a href=&#34;#demystifying-rnns-a-deep-dive-into-dimensions-and-parameters&#34; class=&#34;header-anchor-link&#34;&gt;
-&lt;svg
-    xmlns=&#34;http://www.w3.org/2000/svg&#34;
-    width=&#34;1rem&#34; height=&#34;1rem&#34; viewBox=&#34;0 0 24 24&#34; fill=&#34;none&#34;
-    stroke=&#34;currentColor&#34; stroke-width=&#34;2&#34; stroke-linecap=&#34;round&#34;
-    stroke-linejoin=&#34;round&#34;&gt;
-    &lt;line x1=&#34;4&#34; y1=&#34;9&#34; x2=&#34;20&#34; y2=&#34;9&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;4&#34; y1=&#34;15&#34; x2=&#34;20&#34; y2=&#34;15&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;10&#34; y1=&#34;3&#34; x2=&#34;8&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;&lt;line x1=&#34;16&#34; y1=&#34;3&#34; x2=&#34;14&#34; y2=&#34;21&#34;&gt;&lt;/line&gt;
-&lt;/svg&gt;
-
-&lt;/a&gt;
-&lt;/h1&gt;
-
-&lt;p&gt;&lt;em&gt;Understanding what really happens inside Recurrent Neural Networks&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;When learning about Recurrent Neural Networks (RNNs), many tutorials focus on the high-level concept of &amp;ldquo;memory&amp;rdquo; but gloss over the practical details of how they actually work. As someone who struggled with these details, I want to share the insights that finally made RNNs click for me.&lt;/p&gt;</description>
+      <guid>https://hasantasdiq.github.io/projects/parqura/</guid>
+      <description>Cooperative multi-agent reinforcement learning (QMIX) for fidelity-aware routing of many concurrent requests in capacity-limited quantum networks.</description>
     </item>
     
     <item>
@@ -288,15 +113,6 @@
       
       <guid>https://hasantasdiq.github.io/projects/heuristic/</guid>
       <description>Scalable heuristic algorithms for near-optimal quantum repeater placement with orders-of-magnitude speedup over ILP.</description>
-    </item>
-    
-    <item>
-      <title></title>
-      <link>https://hasantasdiq.github.io/projects/parqura/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      
-      <guid>https://hasantasdiq.github.io/projects/parqura/</guid>
-      <description>&lt;p&gt;&lt;strong&gt;Coming Soon&amp;hellip;&lt;/strong&gt;&lt;/p&gt;</description>
     </item>
     
   </channel>

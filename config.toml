@@ -14,8 +14,8 @@ publishDir = "docs"
           inline = [['\(', '\)']]
 
 [params]
-  author = "Your Name"
-  description = "A brief description of your site"
+  author = "Tasdiqul Islam"
+  description = "Tasdiqul Islam, Ph.D. in Computer Science (UT Arlington). Research on quantum network routing, entanglement management and reinforcement learning."
   showReadingTime = true
   dateFormat = "January 2, 2006"
   enableComments = true
