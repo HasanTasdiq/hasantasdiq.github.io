@@ -3,7 +3,7 @@ title: "Adaptive Entanglement Generation for Quantum Routing"
 date: 2024-07-01
 summary: "A deep reinforcement learning framework for fast and scalable entanglement generation in quantum networks."
 tags: ["Quantum Networks", "Reinforcement Learning", "Quantum Routing"]
-draf: False
+draft: false
 ---
 
 ## Project Overview

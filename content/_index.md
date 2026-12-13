@@ -6,12 +6,14 @@ balloon_img_src_dark: 'headshot.png'
 balloon_circle: true
 draft: false
 imgTitle: 'Tasdiqul Islam'
-imgSubtitle: 'HELLO WORLD'
+imgSubtitle: 'Quantum Networks · Reinforcement Learning'
 ---
 # Tasdiqul Islam
 _Ph.D. in Computer Science, University of Texas at Arlington (2026)_
 
-**Research focus:** Quantum Networks
+I design learning-based control planes for the quantum internet: routing, entanglement generation and swapping, and resource scheduling under fidelity and decoherence constraints. My work combines deep and multi-agent reinforcement learning with quantum network modeling, backed by 3+ years of industry software engineering.
+
+**Research interests:** Quantum network routing · Entanglement management · Multi-agent reinforcement learning · Quantum key distribution · Distributed systems
 
 **Ph.D. Advisor:** [Prof. Hao Che](https://www.uta.edu/academics/faculty/profile?user=hche)
 
@@ -27,17 +29,16 @@ _Ph.D. in Computer Science, University of Texas at Arlington (2026)_
 - 📄 *July 2024*: One full paper and one poster published in *2024 International Conference on Quantum Communications, Networking, and Computing (QCNC)*  
 - 📄 *Oct 2023*: Paper published in *2023 IEEE 48th Conference on Local Computer Networks (LCN)*
 - 🎓 *Aug 2022*: Started Ph.D. in Computer Science at *University of Texas at Arlington* 
-- 💼 *April 2021*: Promoted to Senior Software Engineer in Reve Systems Ltd., Dhaka, Bangladesh 
-- 💼 *October 2020*: Joined as Software Engineer in Reve Systems Ltd., Dhaka, Bangladesh 
-- 💼 *Jan 2019*: Joined as Software Developer in Cokreates Ltd., Dhaka, Bangladesh
 - 🎓 *Oct 2018*: Earned B.Sc. in Computer Science & Engineering, *Bangladesh University of Engineering & Technology* 
 
 ---
 
 ## Quick Links
-- [About](/about/)  
+- [About & Education](/about/)  
 - [Research](/research/)  
-- [Publications](/publications/) 
+- [Publications](/publications/)  
+- [Dissertation](https://mavmatrix.uta.edu/cse_dissertations2/20/)
+
 ---
 
 ## Find Me Online
