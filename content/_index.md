@@ -29,7 +29,7 @@ I design learning-based control planes for the quantum internet: routing, entang
 - 📄 *July 2024*: One full paper and one poster published in *2024 International Conference on Quantum Communications, Networking, and Computing (QCNC)*  
 - 📄 *Oct 2023*: Paper published in *2023 IEEE 48th Conference on Local Computer Networks (LCN)*
 - 🎓 *Aug 2022*: Started Ph.D. in Computer Science at *University of Texas at Arlington* 
-- 🎓 *Oct 2018*: Earned B.Sc. in Computer Science & Engineering, *Bangladesh University of Engineering & Technology* 
+- 🎓 *2019*: Earned B.Sc. in Computer Science & Engineering, *Bangladesh University of Engineering & Technology* 
 
 ---
 
