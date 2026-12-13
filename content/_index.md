@@ -9,17 +9,20 @@ imgTitle: 'Tasdiqul Islam'
 imgSubtitle: 'HELLO WORLD'
 ---
 # Tasdiqul Islam
-_Ph.D. Student in Computer Science, University of Texas at Arlington_
+_Ph.D. in Computer Science, University of Texas at Arlington (2026)_
 
 **Research focus:** Quantum Networks
 
-**Advisor:** [Prof. Hao Che](https://www.uta.edu/academics/faculty/profile?user=hche)
+**Ph.D. Advisor:** [Prof. Hao Che](https://www.uta.edu/academics/faculty/profile?user=hche)
 
 **Email:** txi7184 [at] mavs [dot] uta [dot] edu
 
 ---
 
 ## News
+- 📄 *Sep 2026*: Paper published at *ACM SIGCOMM QuNet 2026* (Workshop on Quantum Networks and Distributed Quantum Computing)  
+- 🎓 *Aug 2026*: Completed Ph.D. in Computer Science at *University of Texas at Arlington*. Dissertation: [*Scalable Quantum Network Routing through Reinforcement Learning and Resource Optimization*](https://mavmatrix.uta.edu/cse_dissertations2/20/)  
+- 📝 *Aug 2026*: New preprint on scalable QKD via GHZ entanglement and qubit reuse ([arXiv:2608.21667](https://arxiv.org/abs/2608.21667))  
 - 📄 *Oct 2025*: Paper accepted at *IEEE Consumer Communications & Networking Conference (CCNC) 2026*  
 - 📄 *July 2024*: One full paper and one poster published in *2024 International Conference on Quantum Communications, Networking, and Computing (QCNC)*  
 - 📄 *Oct 2023*: Paper published in *2023 IEEE 48th Conference on Local Computer Networks (LCN)*

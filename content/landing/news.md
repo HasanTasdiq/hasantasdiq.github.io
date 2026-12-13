@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "News"
 weight: 20
 ---
